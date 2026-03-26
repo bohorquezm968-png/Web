@@ -1,0 +1,6 @@
+const boton = document.getElementById('botonInteractivo');
+
+boton.addEventListener('click', () => {
+    alert('¡Hola! Soy Miguel, futuro Ingeniero Electrónico. Gracias por visitar mi página.');
+    console.log('Interacción detectada en el portafolio.');
+});

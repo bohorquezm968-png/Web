@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil de Miguel Bohórquez</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card">
+        <h1 id="nombre">Miguel Bohórquez</h1>
+        <p class="cedula">C.I: 30.135.639</p>
+        <p class="bio">
+            Estudiante de <strong>Ingeniería Electrónica</strong> (6to semestre). 
+            Apasionado por el diseño de hardware y soluciones tecnológicas.
+        </p>
+        
+        <h3>Proyectos Destacados:</h3>
+        <ul>
+            <li>Medidores de nivel de agua</li>
+            <li>Amplificadores de sonido</li>
+            <li>Sistemas de control analógico</li>
+        </ul>
+
+        <button id="botonInteractivo">¡Saludar!</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
